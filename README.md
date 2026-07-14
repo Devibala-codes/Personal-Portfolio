@@ -1,26 +1,35 @@
 # Devibala S Portfolio
 
-Personal portfolio website built with React, showcasing my projects, technical skills, embedded systems experience, achievements, and contact information.
+Personal portfolio website showcasing projects, technical skills, embedded systems experience, achievements, and contact information.
 
 ## Overview
 
-This portfolio presents my background as an Electrical and Electronics Engineering student at SSN College of Engineering. It highlights my work across embedded systems, web development, research, and technical projects.
+This portfolio presents the background of Devibala S, an Electrical and Electronics Engineering student at SSN College of Engineering. It highlights work across embedded systems, web development, research, and technical projects.
 
 ## Features
 
-- Responsive portfolio layout
-- React-based single-page interface
+- Responsive single-page portfolio
+- React-based interface loaded in the browser
 - Project showcase section
-- Skills and tech stack section
-- Experience and achievements section
-- Resume and contact links
+- Skills and experience sections
+- Achievements and activities highlights
+- Contact and resume links
 
-## Tech Used
+## Tech Stack
 
-- React
+- React 18 via CDN
+- ReactDOM 18 via CDN
+- Babel Standalone
 - JavaScript
 - HTML
 - CSS
+
+## Project Structure
+
+- `index.html` - page entry point
+- `app.jsx` - React components and page content
+- `style.css` - styling and responsive layout
+- `assets/` - resume, profile photo, and other static files
 
 ## Projects Highlighted
 
@@ -30,7 +39,9 @@ This portfolio presents my background as an Electrical and Electronics Engineeri
 
 ## Run Locally
 
-Open the project folder in a terminal and run:
+Because this project uses `app.jsx` in the browser, it should be served through a local server instead of opening `index.html` directly.
+
+Run:
 
 ```bash
 python -m http.server 8000
